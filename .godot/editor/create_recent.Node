@@ -1,0 +1,5 @@
+Node3D
+CharacterBody3D
+CollisionShape3D
+Camera3D
+MeshInstance3D

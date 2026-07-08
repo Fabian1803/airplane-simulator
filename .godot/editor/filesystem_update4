@@ -1,0 +1,6 @@
+res://scenes/basic/camera.tscn
+res://scenes/piso/suelo.gdshader
+res://scenes/player/player.tscn
+res://scenes/piso/piso.tscn
+res://scenes/piso/piso2.tscn
+res://scenes/basic/main.tscn

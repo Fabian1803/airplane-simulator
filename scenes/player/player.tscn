@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://c440qqsoela61"]
+
+[ext_resource type="PackedScene" uid="uid://p2yhmyjn1hf0" path="res://scenes/player/AvionConPiloto.fbx" id="1_8afob"]
+[ext_resource type="Script" uid="uid://hap7nmcbwnk" path="res://scenes/player/player.gd" id="1_dovo2"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_dovo2"]
+height = 76.0944
+radius = 4.56299
+
+[node name="Player" type="CharacterBody3D"]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+script = ExtResource("1_dovo2")
+
+[node name="AvionConPiloto" parent="." instance=ExtResource("1_8afob")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 8.75684, -6.02545)
+shape = SubResource("CylinderShape3D_dovo2")
+
+[node name="pivot" type="Node3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="pivot"]
+current = true

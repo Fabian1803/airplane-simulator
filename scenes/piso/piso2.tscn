@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://bcnloxcs3wmt8"]
+
+[ext_resource type="Shader" uid="uid://btyiyd1nun0st" path="res://scenes/piso/suelo.gdshader" id="1_m6vr7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_627yw"]
+render_priority = 0
+shader = ExtResource("1_m6vr7")
+shader_parameter/scale = 20.0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2pt5b"]
+material = SubResource("ShaderMaterial_627yw")
+size = Vector2(2000, 2000)
+
+[node name="Piso2" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_2pt5b")
